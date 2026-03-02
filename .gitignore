@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local tooling and editor files
+.dlt/
+.vscode/
+__marimo__/
+
+# Local data artifacts
+*.duckdb
+*.duckdb.wal
